@@ -1,0 +1,34 @@
+{
+  "/africa": [
+    308,
+    "/solutions/governments"
+  ],
+  "/cookie-notice": [
+    301,
+    "/privacy-policy"
+  ],
+  "/get-delivery": [
+    301,
+    "/?from=get-delivery"
+  ],
+  "/newsroom/news/announcements/inside-how-zipline-tests-and-improves-safety-systems": [
+    301,
+    "/newsroom/inside-how-zipline-tests-and-improves-safety-systems"
+  ],
+  "/newsroom/news/announcements/zipline-unveils-new-autonomous-system-capable-of-quiet-fast-and-precise-home-delivery": [
+    301,
+    "/newsroom/zipline-unveils-new-autonomous-system-capable-of-quiet-fast-and-precise-home-delivery"
+  ],
+  "/newsroom/stories/articles/why-a-million-deliveries-is-only-the-beginning": [
+    301,
+    "/newsroom/why-a-million-deliveries-is-only-the-beginning"
+  ],
+  "/newsroom/stories/impact": [
+    301,
+    "/impact"
+  ],
+  "/newsroom/stories/research-insights/ghana-impact-evaluation": [
+    301,
+    "/newsroom/ghana-impact-evaluation"
+  ]
+}

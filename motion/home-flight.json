@@ -1,0 +1,909 @@
+{
+  "droneJourneyScenes": [
+    {
+      "id": "explainer-1",
+      "background": {
+        "type": "color",
+        "value": "#f7f4e800"
+      },
+      "drone": {
+        "keyframes": [
+          {
+            "at": 0,
+            "pose": {
+              "position": {
+                "x": 1.45,
+                "y": 130,
+                "z": 0
+              },
+              "rotation": {
+                "x": 2,
+                "y": 54,
+                "z": 1
+              },
+              "scale": {
+                "x": 15.3,
+                "y": 15.3,
+                "z": 15.3
+              }
+            },
+            "clips": {
+              "start": [
+                "EmptyDroidAction2",
+                "ActionCable",
+                "ZipBag.001Action",
+                "Empty_RightdoorDroidAction",
+                "Empty_doorsDroidAction"
+              ]
+            }
+          },
+          {
+            "at": 0.1,
+            "pose": {
+              "position": {
+                "x": 1.45,
+                "y": 130,
+                "z": 0
+              },
+              "rotation": {
+                "x": 2,
+                "y": 54,
+                "z": 1
+              },
+              "scale": {
+                "x": 15.3,
+                "y": 15.3,
+                "z": 15.3
+              }
+            },
+            "clips": {
+              "start": [
+                "Empty_RightdoorDroidAction",
+                "Empty_doorsDroidAction"
+              ],
+              "end": [
+                "EmptyDroidAction2",
+                "ActionCable",
+                "ZipBag.001Action"
+              ]
+            }
+          },
+          {
+            "at": 1,
+            "pose": {
+              "position": {
+                "x": 1.45,
+                "y": 123.5,
+                "z": 0
+              },
+              "rotation": {
+                "x": 2,
+                "y": 54,
+                "z": 1
+              },
+              "scale": {
+                "x": 15.3,
+                "y": 15.3,
+                "z": 15.3
+              }
+            },
+            "clips": {
+              "end": [
+                "Empty_RightdoorDroidAction",
+                "Empty_doorsDroidAction"
+              ]
+            }
+          }
+        ],
+        "tabletKeyframes": [
+          {
+            "at": 0,
+            "pose": {
+              "position": {
+                "x": 0.35,
+                "y": 62,
+                "z": 0
+              },
+              "rotation": {
+                "x": 2,
+                "y": 54,
+                "z": 1
+              },
+              "scale": {
+                "x": 7.05,
+                "y": 7.05,
+                "z": 7.05
+              }
+            },
+            "clips": {
+              "start": [
+                "EmptyDroidAction2",
+                "ActionCable",
+                "ZipBag.001Action",
+                "Empty_RightdoorDroidAction",
+                "Empty_doorsDroidAction"
+              ]
+            }
+          },
+          {
+            "at": 0.1,
+            "pose": {
+              "position": {
+                "x": 0.35,
+                "y": 61,
+                "z": 0
+              },
+              "rotation": {
+                "x": 2,
+                "y": 54,
+                "z": 1
+              },
+              "scale": {
+                "x": 7.05,
+                "y": 7.05,
+                "z": 7.05
+              }
+            },
+            "clips": {
+              "end": [
+                "EmptyDroidAction2",
+                "ActionCable",
+                "ZipBag.001Action"
+              ]
+            }
+          },
+          {
+            "at": 1,
+            "pose": {
+              "position": {
+                "x": 0.35,
+                "y": 57.7,
+                "z": 0
+              },
+              "rotation": {
+                "x": 2,
+                "y": 54,
+                "z": 1
+              },
+              "scale": {
+                "x": 7.05,
+                "y": 7.05,
+                "z": 7.05
+              }
+            }
+          }
+        ],
+        "mobileKeyframes": [
+          {
+            "at": 0,
+            "pose": {
+              "position": {
+                "x": 37.75,
+                "y": 1950,
+                "z": 0.1
+              },
+              "rotation": {
+                "x": 10,
+                "y": 55,
+                "z": 0
+              },
+              "scale": {
+                "x": 220.4,
+                "y": 220.4,
+                "z": 220.4
+              }
+            },
+            "clips": {
+              "start": [
+                "EmptyDroidAction2",
+                "ActionCable",
+                "ZipBag.001Action",
+                "Empty_RightdoorDroidAction",
+                "Empty_doorsDroidAction"
+              ]
+            }
+          },
+          {
+            "at": 0.1,
+            "pose": {
+              "position": {
+                "x": 37.75,
+                "y": 1950,
+                "z": 0.1
+              },
+              "rotation": {
+                "x": 10,
+                "y": 55,
+                "z": 0
+              },
+              "scale": {
+                "x": 220.4,
+                "y": 220.4,
+                "z": 220.4
+              }
+            },
+            "clips": {
+              "start": [
+                "Empty_RightdoorDroidAction",
+                "Empty_doorsDroidAction"
+              ],
+              "end": [
+                "EmptyDroidAction2",
+                "ActionCable",
+                "ZipBag.001Action"
+              ]
+            }
+          },
+          {
+            "at": 1,
+            "pose": {
+              "position": {
+                "x": 37.75,
+                "y": 1780,
+                "z": 0.1
+              },
+              "rotation": {
+                "x": 10,
+                "y": 55,
+                "z": 0
+              },
+              "scale": {
+                "x": 220.4,
+                "y": 220.4,
+                "z": 220.4
+              }
+            },
+            "clips": {
+              "end": [
+                "Empty_RightdoorDroidAction",
+                "Empty_doorsDroidAction"
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "explainer-2",
+      "background": {
+        "type": "color",
+        "value": "#f7f4e800"
+      },
+      "drone": {
+        "keyframes": [
+          {
+            "at": 0.2,
+            "pose": {
+              "position": {
+                "x": 1.45,
+                "y": 123.5,
+                "z": 0
+              },
+              "rotation": {
+                "x": 2,
+                "y": 54,
+                "z": 1
+              },
+              "scale": {
+                "x": 15.3,
+                "y": 15.3,
+                "z": 15.3
+              }
+            },
+            "clips": {
+              "start": [
+                "Empty_RightdoorDroidAction",
+                "Empty_doorsDroidAction"
+              ]
+            }
+          },
+          {
+            "at": 0.3,
+            "pose": {
+              "position": {
+                "x": 1.45,
+                "y": 123.5,
+                "z": 0
+              },
+              "rotation": {
+                "x": 2,
+                "y": 54,
+                "z": 1
+              },
+              "scale": {
+                "x": 15.3,
+                "y": 15.3,
+                "z": 15.3
+              }
+            },
+            "clips": {
+              "end": [
+                "Empty_RightdoorDroidAction",
+                "Empty_doorsDroidAction"
+              ]
+            }
+          },
+          {
+            "at": 0.35,
+            "pose": {
+              "position": {
+                "x": 1.45,
+                "y": 123.5,
+                "z": 0
+              },
+              "rotation": {
+                "x": 2,
+                "y": 54,
+                "z": 1
+              },
+              "scale": {
+                "x": 15.3,
+                "y": 15.3,
+                "z": 15.3
+              }
+            },
+            "clips": {
+              "end": [
+                "EmptyDroidAction2",
+                "ActionCable"
+              ],
+              "start": [
+                "ZipBagBounce"
+              ]
+            }
+          },
+          {
+            "at": 0.485,
+            "pose": {
+              "position": {
+                "x": 1.45,
+                "y": 123.5,
+                "z": 0
+              },
+              "rotation": {
+                "x": 2,
+                "y": 54,
+                "z": 1
+              },
+              "scale": {
+                "x": 15.3,
+                "y": 15.3,
+                "z": 15.3
+              }
+            },
+            "clips": {
+              "pause": [
+                "EmptyDroidAction2",
+                "ActionCable"
+              ]
+            }
+          },
+          {
+            "at": 0.56,
+            "pose": {
+              "position": {
+                "x": 1.45,
+                "y": 123.5,
+                "z": 0
+              },
+              "rotation": {
+                "x": 2,
+                "y": 54,
+                "z": 1
+              },
+              "scale": {
+                "x": 15.3,
+                "y": 15.3,
+                "z": 15.3
+              }
+            },
+            "clips": {
+              "end": [
+                "Empty_RightdoorDroidAction",
+                "Empty_doorsDroidAction"
+              ]
+            }
+          },
+          {
+            "at": 0.7,
+            "pose": {
+              "position": {
+                "x": 1.45,
+                "y": 123.5,
+                "z": 0
+              },
+              "rotation": {
+                "x": 2,
+                "y": 54,
+                "z": 1
+              },
+              "scale": {
+                "x": 15.3,
+                "y": 15.3,
+                "z": 15.3
+              }
+            },
+            "clips": {
+              "end": [
+                "ZipBagBounce",
+                "Empty_RightdoorDroidAction",
+                "Empty_doorsDroidAction"
+              ],
+              "start": [
+                "Empty_RightdoorDroidAction",
+                "Empty_doorsDroidAction"
+              ]
+            }
+          }
+        ],
+        "tabletKeyframes": [
+          {
+            "at": 0.2,
+            "pose": {
+              "position": {
+                "x": 0.35,
+                "y": 57.7,
+                "z": 0
+              },
+              "rotation": {
+                "x": 2,
+                "y": 54,
+                "z": 1
+              },
+              "scale": {
+                "x": 7.05,
+                "y": 7.05,
+                "z": 7.05
+              }
+            },
+            "clips": {
+              "start": [
+                "Empty_RightdoorDroidAction",
+                "Empty_doorsDroidAction"
+              ]
+            }
+          },
+          {
+            "at": 0.3,
+            "pose": {
+              "position": {
+                "x": 0.35,
+                "y": 57.7,
+                "z": 0
+              },
+              "rotation": {
+                "x": 2,
+                "y": 54,
+                "z": 1
+              },
+              "scale": {
+                "x": 7.05,
+                "y": 7.05,
+                "z": 7.05
+              }
+            },
+            "clips": {
+              "end": [
+                "Empty_RightdoorDroidAction",
+                "Empty_doorsDroidAction"
+              ]
+            }
+          },
+          {
+            "at": 0.35,
+            "pose": {
+              "position": {
+                "x": 0.35,
+                "y": 57.7,
+                "z": 0
+              },
+              "rotation": {
+                "x": 2,
+                "y": 54,
+                "z": 1
+              },
+              "scale": {
+                "x": 7.05,
+                "y": 7.05,
+                "z": 7.05
+              }
+            },
+            "clips": {
+              "end": [
+                "EmptyDroidAction2",
+                "ActionCable"
+              ],
+              "start": [
+                "ZipBagBounce"
+              ]
+            }
+          },
+          {
+            "at": 0.45,
+            "pose": {
+              "position": {
+                "x": 0.35,
+                "y": 57.7,
+                "z": 0
+              },
+              "rotation": {
+                "x": 2,
+                "y": 54,
+                "z": 1
+              },
+              "scale": {
+                "x": 7.05,
+                "y": 7.05,
+                "z": 7.05
+              }
+            },
+            "clips": {
+              "pause": [
+                "EmptyDroidAction2",
+                "ActionCable"
+              ]
+            }
+          },
+          {
+            "at": 0.56,
+            "pose": {
+              "position": {
+                "x": 0.35,
+                "y": 57.7,
+                "z": 0
+              },
+              "rotation": {
+                "x": 2,
+                "y": 54,
+                "z": 1
+              },
+              "scale": {
+                "x": 7.05,
+                "y": 7.05,
+                "z": 7.05
+              }
+            },
+            "clips": {
+              "end": [
+                "Empty_RightdoorDroidAction",
+                "Empty_doorsDroidAction"
+              ]
+            }
+          },
+          {
+            "at": 0.7,
+            "pose": {
+              "position": {
+                "x": 0.35,
+                "y": 57.7,
+                "z": 0
+              },
+              "rotation": {
+                "x": 2,
+                "y": 54,
+                "z": 1
+              },
+              "scale": {
+                "x": 7.05,
+                "y": 7.05,
+                "z": 7.05
+              }
+            },
+            "clips": {
+              "end": [
+                "ZipBagBounce",
+                "Empty_RightdoorDroidAction",
+                "Empty_doorsDroidAction"
+              ],
+              "start": [
+                "Empty_RightdoorDroidAction",
+                "Empty_doorsDroidAction"
+              ]
+            }
+          }
+        ],
+        "mobileKeyframes": [
+          {
+            "at": 0.2,
+            "pose": {
+              "position": {
+                "x": 37.75,
+                "y": 1780,
+                "z": 0.1
+              },
+              "rotation": {
+                "x": 10,
+                "y": 55,
+                "z": 0
+              },
+              "scale": {
+                "x": 220.4,
+                "y": 220.4,
+                "z": 220.4
+              }
+            },
+            "clips": {
+              "start": [
+                "Empty_RightdoorDroidAction",
+                "Empty_doorsDroidAction"
+              ]
+            }
+          },
+          {
+            "at": 0.3,
+            "pose": {
+              "position": {
+                "x": 37.75,
+                "y": 1780,
+                "z": 0.1
+              },
+              "rotation": {
+                "x": 10,
+                "y": 55,
+                "z": 0
+              },
+              "scale": {
+                "x": 220.4,
+                "y": 220.4,
+                "z": 220.4
+              }
+            },
+            "clips": {
+              "end": [
+                "Empty_RightdoorDroidAction",
+                "Empty_doorsDroidAction"
+              ]
+            }
+          },
+          {
+            "at": 0.35,
+            "pose": {
+              "position": {
+                "x": 37.75,
+                "y": 1780,
+                "z": 0.1
+              },
+              "rotation": {
+                "x": 10,
+                "y": 55,
+                "z": 0
+              },
+              "scale": {
+                "x": 220.4,
+                "y": 220.4,
+                "z": 220.4
+              }
+            },
+            "clips": {
+              "end": [
+                "EmptyDroidAction2",
+                "ActionCable"
+              ],
+              "start": [
+                "ZipBagBounce"
+              ]
+            }
+          },
+          {
+            "at": 0.465,
+            "pose": {
+              "position": {
+                "x": 37.75,
+                "y": 1780,
+                "z": 0.1
+              },
+              "rotation": {
+                "x": 10,
+                "y": 55,
+                "z": 0
+              },
+              "scale": {
+                "x": 220.4,
+                "y": 220.4,
+                "z": 220.4
+              }
+            },
+            "clips": {
+              "pause": [
+                "EmptyDroidAction2",
+                "ActionCable"
+              ]
+            }
+          },
+          {
+            "at": 0.56,
+            "pose": {
+              "position": {
+                "x": 37.75,
+                "y": 1780,
+                "z": 0.1
+              },
+              "rotation": {
+                "x": 10,
+                "y": 55,
+                "z": 0
+              },
+              "scale": {
+                "x": 220.4,
+                "y": 220.4,
+                "z": 220.4
+              }
+            },
+            "clips": {
+              "end": [
+                "Empty_RightdoorDroidAction",
+                "Empty_doorsDroidAction"
+              ]
+            }
+          },
+          {
+            "at": 0.7,
+            "pose": {
+              "position": {
+                "x": 37.75,
+                "y": 1780,
+                "z": 0.1
+              },
+              "rotation": {
+                "x": 10,
+                "y": 55,
+                "z": 0
+              },
+              "scale": {
+                "x": 220.4,
+                "y": 220.4,
+                "z": 220.4
+              }
+            },
+            "clips": {
+              "end": [
+                "ZipBagBounce",
+                "Empty_RightdoorDroidAction",
+                "Empty_doorsDroidAction"
+              ],
+              "start": [
+                "Empty_RightdoorDroidAction",
+                "Empty_doorsDroidAction"
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "explainer-3",
+      "background": {
+        "type": "color",
+        "value": "#f7f4e800"
+      },
+      "drone": {
+        "keyframes": [
+          {
+            "at": 1,
+            "pose": {
+              "position": {
+                "x": 1.45,
+                "y": 123.5,
+                "z": 0
+              },
+              "rotation": {
+                "x": 2,
+                "y": 54,
+                "z": 1
+              },
+              "scale": {
+                "x": 15.3,
+                "y": 15.3,
+                "z": 15.3
+              }
+            },
+            "clips": {
+              "start": [
+                "EmptyDroidAction2",
+                "ActionCable"
+              ]
+            }
+          }
+        ],
+        "tabletKeyframes": [
+          {
+            "at": 1,
+            "pose": {
+              "position": {
+                "x": 0.35,
+                "y": 57.7,
+                "z": 0
+              },
+              "rotation": {
+                "x": 2,
+                "y": 54,
+                "z": 1
+              },
+              "scale": {
+                "x": 7.05,
+                "y": 7.05,
+                "z": 7.05
+              }
+            },
+            "clips": {
+              "start": [
+                "EmptyDroidAction2",
+                "ActionCable"
+              ]
+            }
+          }
+        ],
+        "mobileKeyframes": [
+          {
+            "at": 1,
+            "pose": {
+              "position": {
+                "x": 37.75,
+                "y": 1780,
+                "z": 0.1
+              },
+              "rotation": {
+                "x": 10,
+                "y": 55,
+                "z": 0
+              },
+              "scale": {
+                "x": 220.4,
+                "y": 220.4,
+                "z": 220.4
+              }
+            },
+            "clips": {
+              "start": [
+                "EmptyDroidAction2",
+                "ActionCable"
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "empty-1",
+      "background": {
+        "type": "color",
+        "value": "#F7F4E8"
+      }
+    },
+    {
+      "id": "empty-2",
+      "background": {
+        "type": "color",
+        "value": "#F7F4E8"
+      }
+    },
+    {
+      "id": "empty-3",
+      "background": {
+        "type": "color",
+        "value": "#F7F4E8"
+      }
+    },
+    {
+      "id": "empty-4",
+      "background": {
+        "type": "color",
+        "value": "#F7F4E8"
+      }
+    },
+    {
+      "id": "empty-5",
+      "background": {
+        "type": "color",
+        "value": "#F7F4E8"
+      }
+    }
+  ],
+  "droneLoopClips": [
+    "Driver_HelixMiniFront",
+    "Driver_HelixMiniBack",
+    "Helix_MainDroid",
+    "Driver_HelixBackDroidAction.002",
+    "idleHome"
+  ]
+}
