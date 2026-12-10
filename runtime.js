@@ -18,7 +18,7 @@
     return { articles: articles.slice(start, start + size), hasMore: start + size < articles.length };
   }
 
-  window.ZiplinePreview = {
+  window.WatflightPreview = {
     alignDates(cards) {
       const normalize = title => title?.trim().replace(/\s+/g, " ");
       const byLink = new Map(cards.map(([href, , date]) => [href, date]));
@@ -98,7 +98,7 @@
     if (!notice.open) notice.showModal();
   }
 
-  window.ZiplinePreview.submitContact = async () => {
+  window.WatflightPreview.submitContact = async () => {
     openLiveFormNotice();
     return new Response(JSON.stringify({error:"Use the live form to send your message."}), {
       status: 409, headers: {"Content-Type":"application/json"},

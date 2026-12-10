@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Serve the captured Zipline frontend, its media, and its React route payloads."""
+"""Serve the Watflight website, its media, and its React route payloads."""
 import argparse
 import functools
 import gzip
@@ -65,7 +65,7 @@ def page_bytes(raw, path=None):
         card_data = json.dumps(cards).replace("<", "\\u003c").encode()
         # Vercel rendered these short dates in UTC. Match the client's published
         # date formatter before React hydrates the server-rendered cards.
-        script = b"<script>window.ZiplinePreview.alignDates(" + card_data + b");document.currentScript.remove()</script>"
+        script = b"<script>window.WatflightPreview.alignDates(" + card_data + b");document.currentScript.remove()</script>"
         raw = raw.replace(b"</main>", script + b"</main>", 1)
     return raw.replace(b"<head>", b'<head><script src="/__preview/runtime.js"></script>', 1)
 
@@ -74,12 +74,12 @@ def script_bytes(raw):
     raw = branded_bytes(local_urls(raw))
     raw = raw.replace(b"https://js.hsforms.net/forms/embed/v2.js", b"/__preview/forms.js")
     raw = raw.replace(b"https://boards.greenhouse.io/embed/job_app?for=flyzipline&token=", b"/__preview/role?job=")
-    raw = raw.replace(b'fetch("/api/contact-us",', b'window.ZiplinePreview.submitContact(')
+    raw = raw.replace(b'fetch("/api/contact-us",', b'window.WatflightPreview.submitContact(')
     # The media helper also recognizes source URLs by pattern before deriving
     # poster frames and clip renditions. Keep that recognition for local paths.
     raw = raw.replace(rb"^https?:\/\/res\.cloudinary\.com\/",
                       rb"^(?:https?:\/\/|\/assets\/)res\.cloudinary\.com\/")
-    return READ_ACTION.sub(lambda m: b"window.ZiplinePreview." + m[1], raw)
+    return READ_ACTION.sub(lambda m: b"window.WatflightPreview." + m[1], raw)
 
 
 def media_type(path):
@@ -187,7 +187,7 @@ def text_file(path, modified):
         return page_bytes(raw, path)
     if path.suffix == ".js":
         if path.name == "2i2l-exe3lb1x.js":
-            raw = raw.replace(b"={droneJourneyScenes:[", b"=window.ZiplineMotion??{droneJourneyScenes:[", 1)
+            raw = raw.replace(b"={droneJourneyScenes:[", b"=window.WatflightMotion??{droneJourneyScenes:[", 1)
         return script_bytes(raw)
     return local_urls(raw)
 
@@ -209,7 +209,7 @@ def byte_range(header, size):
 
 
 class Archive(BaseHTTPRequestHandler):
-    server_version = "ZiplinePreview"
+    server_version = "WatflightPreview"
     protocol_version = "HTTP/1.1"
 
     def handle(self):
@@ -317,7 +317,7 @@ class Archive(BaseHTTPRequestHandler):
         if path == "/__preview/runtime.js":
             motion = (ROOT / "motion" / "home-flight.json").read_bytes()
             runtime = (ROOT / "runtime.js").read_bytes()
-            return self.reply(200, b"window.ZiplineMotion=" + motion + b";" + runtime, "text/javascript")
+            return self.reply(200, b"window.WatflightMotion=" + motion + b";" + runtime, "text/javascript")
         if path.startswith("/assets/cdn-cookieyes.com/client_data/") and path.endswith("/script.js"):
             return self.send_file(SITE / "__preview" / "preferences.js")
         if path == "/__preview/role":
@@ -366,12 +366,12 @@ class Archive(BaseHTTPRequestHandler):
     do_HEAD = do_GET
 
     def do_POST(self):
-        # This local frontend has no access to Zipline's submission services.
+        # This local frontend has no access to the external submission services.
         # Close this connection so unread request bytes cannot become another request.
         self.close_connection = True
         if self.path.startswith("/assets/log.cookieyes.com/"):
             return self.reply(204)
-        self.reply(405, b'{"error":"Complete this submission on zipline.com."}', "application/json",
+        self.reply(405, b'{"error":"Complete this submission on the linked form."}', "application/json",
                    {"Allow": "GET, HEAD", "Connection": "close"})
 
 
@@ -382,7 +382,7 @@ def main():
     args = parser.parse_args()
     with ThreadingHTTPServer(("127.0.0.1", args.port), Archive) as server:
         url = f"http://127.0.0.1:{server.server_port}/"
-        print(f"Zipline preview at {url}", flush=True)
+        print(f"Watflight preview at {url}", flush=True)
         if args.open:
             import webbrowser
             webbrowser.open(url)
